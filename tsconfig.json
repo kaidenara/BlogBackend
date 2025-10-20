@@ -1,0 +1,45 @@
+{
+
+  // "compilerOptions": {
+
+  //   "module": "nodenext",
+  //   "target": "esnext",
+  //   "types": [],
+
+  //   "sourceMap": true,
+  //   "declaration": true,
+  //   "declarationMap": true,
+
+  //   // Stricter Typechecking Options
+  //   "noUncheckedIndexedAccess": true,
+  //   "exactOptionalPropertyTypes": true,
+
+  //   // Recommended Options
+  //   "strict": true,
+  //   "jsx": "react-jsx",
+  //   "verbatimModuleSyntax": true,
+  //   "isolatedModules": true,
+  //   "noUncheckedSideEffectImports": true,
+  //   "moduleDetection": "force",
+  //   "skipLibCheck": true,
+
+  //   "outDir": "./dist",
+  //   "rootDir": "./src",
+  //   "esModuleInterop": true
+
+  // }
+
+   "compilerOptions": {
+    "module": "commonjs",
+    "target": "ES6",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "sourceMap": true,
+    "isolatedModules": true,
+    "moduleResolution": "node"
+  }
+}
